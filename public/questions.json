@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "question": "Vue.js 是什麼？",
+    "type": "single",
+    "options": ["前端框架", "後端框架", "資料庫", "伺服器軟體"],
+    "answer": 0,
+    "explanation": "Vue.js 是一個用於構建使用者介面的漸進式 JavaScript 框架。"
+  },
+  {
+    "id": 2,
+    "question": "以下哪個是 Vue 3 的特性？",
+    "type": "multiple",
+    "options": ["Composition API", "Options API", "TypeScript 支援", "都不是"],
+    "answer": [0, 1, 2],
+    "explanation": "Vue 3 同時支持 Composition API 和 Options API，並提供完整的 TypeScript 支援。"
+  },
+  {
+    "id": 3,
+    "question": "v-if 和 v-show 在性能上沒有區別",
+    "type": "boolean",
+    "options": ["是", "否"],
+    "answer": 1,
+    "explanation": "v-if 是條件渲染（dom 會被移除），v-show 只是 CSS 隱藏。高頻切換用 v-show，否則用 v-if。"
+  },
+  {
+    "id": 4,
+    "question": "ref() 用來做什麼？",
+    "type": "single",
+    "options": ["創建响應式數據", "創建全局變數", "創建常數", "都不是"],
+    "answer": 0,
+    "explanation": "ref() 是 Vue 3 Composition API 中創建响應式引用的函數。"
+  },
+  {
+    "id": 5,
+    "question": "可以在 v-for 中使用 v-if 進行條件渲染",
+    "type": "boolean",
+    "options": ["是", "否"],
+    "answer": 0,
+    "explanation": "可以，但通常建議在 v-for 前用計算屬性過濾資料，效能會更好。"
+  }
+]
